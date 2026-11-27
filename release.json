@@ -2,8 +2,78 @@
   "schema_version": 1,
   "version": "2.0.0-alpha.7",
   "environment": "tester",
-  "release": "bd61125685d0214f",
+  "release": "b3f0d76bf9abd013",
   "resources": [
+    {
+      "url": "apps/algae-kelp/identification-photos-10.js",
+      "sha256": "f607559be4143560849b9093ad84fde73860205d640c968160d26f74f73159ac",
+      "bytes": 86014
+    },
+    {
+      "url": "apps/algae-kelp/identification-photos-11.js",
+      "sha256": "63b809ce6f5da4b33846c76aaffbb4470cc2aa0278c4065c650fec0afec46d50",
+      "bytes": 102626
+    },
+    {
+      "url": "apps/algae-kelp/identification-photos-12.js",
+      "sha256": "a71e548f41ebd53406063c812a887fa78177e96deea1a9755db3dae6ae9e66cc",
+      "bytes": 153706
+    },
+    {
+      "url": "apps/algae-kelp/identification-photos-2.js",
+      "sha256": "8bf2e06cb5d1cd718e9af334ec628aa9268d942193dade50433c2b59cff1e6d4",
+      "bytes": 442708
+    },
+    {
+      "url": "apps/algae-kelp/identification-photos-3.js",
+      "sha256": "a2b670073cdc7a13faf54cb06bc83896025dfbd54b5667322aaf962e8f565ac6",
+      "bytes": 440105
+    },
+    {
+      "url": "apps/algae-kelp/identification-photos-4.js",
+      "sha256": "0161e504f6ae04be98ab9c76314b7d84c8d2c6646bd48b4dfe1437da8b391ca4",
+      "bytes": 396028
+    },
+    {
+      "url": "apps/algae-kelp/identification-photos-5.js",
+      "sha256": "08fdc96d353f3791df4fb5cb5ce844a21d47498221bf0866e43e7b8bc35d2047",
+      "bytes": 427296
+    },
+    {
+      "url": "apps/algae-kelp/identification-photos-6.js",
+      "sha256": "d0a639a047ed609c087ed1c727c1126cad045a8d91ad8d6a6345574c4ece7ee6",
+      "bytes": 136965
+    },
+    {
+      "url": "apps/algae-kelp/identification-photos-7.js",
+      "sha256": "3510eac0a7e4115b7d7858c21ce6ed0446246f18d660c3b2b97e25025ee15fc0",
+      "bytes": 158248
+    },
+    {
+      "url": "apps/algae-kelp/identification-photos-8.js",
+      "sha256": "0c05f81cbf9216c84327e5f437bae0596ad30447e273752d6037c7f6aebdc55d",
+      "bytes": 185129
+    },
+    {
+      "url": "apps/algae-kelp/identification-photos-9.js",
+      "sha256": "43ab5b0ea020a0a7381664962ba14071a210d739d3a117165849906ca3417e96",
+      "bytes": 74678
+    },
+    {
+      "url": "apps/algae-kelp/identification-photos.js",
+      "sha256": "3999f692654ffdef3663de8eb2ba498cf449b959cc4fe71b3e621e46663dc18a",
+      "bytes": 737811
+    },
+    {
+      "url": "apps/algae-kelp/index.html",
+      "sha256": "ea096566d1868134db5279ff805aa1070f22eb444df99572e526cb64b771ceab",
+      "bytes": 699152
+    },
+    {
+      "url": "apps/algae-kelp/manifest.json",
+      "sha256": "5da0bb47ec6e07ec9a63643c2c2dff623339021f48b8cdef178a14ad0a169969",
+      "bytes": 1093
+    },
     {
       "url": "apps/applied-water-science-life-support/app.js",
       "sha256": "bc3dd55ca9596858c880256af684e27597e5f2fc2eae6439c5c19daf9e53911c",
@@ -636,13 +706,13 @@
     },
     {
       "url": "registry.json",
-      "sha256": "7ab269f19655e6139ad6c0294ba5826b2031598c2c5b337889536ee51ced799c",
-      "bytes": 422445
+      "sha256": "0a231be8c825acb56e264ca2e692731dd28f1aa42aa70b5ccb14fc70df3b5db1",
+      "bytes": 423687
     },
     {
       "url": "search-index.json",
-      "sha256": "d5eddaa0730b90ff34d630bb7ee7418f36f956ee7e4549e3a5f15cc4998a7941",
-      "bytes": 432830
+      "sha256": "2d9184b7a131c5d640b1cecc30c4971dc76aaf587ba0b619b375829997f81ce7",
+      "bytes": 433095
     },
     {
       "url": "shared/interfaces.json",

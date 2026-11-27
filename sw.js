@@ -1,4 +1,4 @@
-const NAMESPACE='mba-v2-tester',RELEASE='bd61125685d0214f',ROOT=new URL('./',self.location.href),PREFIX=NAMESPACE+':'+ROOT.pathname+':',CACHE=PREFIX+RELEASE;
+const NAMESPACE='mba-v2-tester',RELEASE='b3f0d76bf9abd013',ROOT=new URL('./',self.location.href),PREFIX=NAMESPACE+':'+ROOT.pathname+':',CACHE=PREFIX+RELEASE;
 const absolute=p=>new URL(p,ROOT).href;
 async function digest(response){const bytes=await response.clone().arrayBuffer();return [...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(x=>x.toString(16).padStart(2,'0')).join('');}
 async function verified(response,item){return response&&response.ok&&(await digest(response))===item.sha256;}
