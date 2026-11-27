@@ -2,7 +2,7 @@
   "schema_version": 1,
   "version": "2.0.0-alpha.7",
   "environment": "tester",
-  "release": "b3f0d76bf9abd013",
+  "release": "2a08a201106e9f34",
   "resources": [
     {
       "url": "apps/algae-kelp/identification-photos-10.js",
@@ -71,8 +71,8 @@
     },
     {
       "url": "apps/algae-kelp/manifest.json",
-      "sha256": "5da0bb47ec6e07ec9a63643c2c2dff623339021f48b8cdef178a14ad0a169969",
-      "bytes": 1093
+      "sha256": "be2adfcb9a7f7460d7b1b612fe4e0b0838ea229135cbb0fa0c029a849ba36383",
+      "bytes": 1086
     },
     {
       "url": "apps/applied-water-science-life-support/app.js",
@@ -706,8 +706,8 @@
     },
     {
       "url": "registry.json",
-      "sha256": "0a231be8c825acb56e264ca2e692731dd28f1aa42aa70b5ccb14fc70df3b5db1",
-      "bytes": 423687
+      "sha256": "07cfe852bc32a275ca4374a51a98c2c7263ca59f3a00327d994d1e39b3ac5ffc",
+      "bytes": 423680
     },
     {
       "url": "search-index.json",

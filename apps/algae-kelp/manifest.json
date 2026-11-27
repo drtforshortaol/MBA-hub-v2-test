@@ -2,7 +2,7 @@
   "schema_version": 1,
   "app_id": "algae-kelp",
   "title": "Algae & Kelp",
-  "category": "volunteer-tools",
+  "category": "concepts",
   "type": "reference",
   "version": "1.0.0",
   "entry_point": "apps/algae-kelp/index.html",
